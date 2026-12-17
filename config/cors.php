@@ -6,9 +6,9 @@ return [
     'allowed_methods' => ['*'],
 
     'allowed_origins' => array_filter([
-        env('FRONTEND_URL', 'http://localhost:4173'),
-        'http://localhost:4173',
-        'https://localhost:4173',
+        env('FRONTEND_URL', 'http://localhost:4321'),
+        'https://giangvincent.vercel.app',
+        'http://localhost:4321',
     ]),
 
     'allowed_origin_patterns' => [],
